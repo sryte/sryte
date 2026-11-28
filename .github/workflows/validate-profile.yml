@@ -1,0 +1,50 @@
+name: Validate profile README assets
+
+on:
+  push:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/**"
+      - ".github/workflows/validate-profile.yml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "assets/**"
+      - "scripts/**"
+      - ".github/workflows/validate-profile.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Check Python syntax
+        run: python -m py_compile scripts/generate_projects.py
+
+      - name: Check generated project graphic is up to date
+        run: |
+          python scripts/generate_projects.py
+          git diff --exit-code -- assets/projects.svg
+
+      - name: Parse SVG files
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          for path in ("assets/terminal.svg", "assets/projects.svg"):
+              ET.parse(path)
+              print(f"Valid SVG: {path}")
+          PY
