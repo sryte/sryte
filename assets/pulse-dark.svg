@@ -14,7 +14,7 @@
       .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
       .beam { animation: pulseSlide 9s cubic-bezier(0.4, 0, 0.2, 1) 1.2s infinite; }
       .pulse-dot { animation: dotBeat 2.8s ease-in-out infinite; }
-      .beacon-ring { animation: ringPing 2.8s ease-out infinite; transform-origin: 540.0px 118.0px; }
+      .beacon-ring { animation: ringPing 2.8s ease-out infinite; transform-origin: 540.0px 103.5px; }
       @keyframes pulseSlide {
         0% { transform: translateX(-200px); opacity: 0; }
         20% { opacity: 0.85; }
@@ -43,8 +43,8 @@
     <circle cx="28" cy="21" r="2.6" fill="#FAFAFA" class="pulse-dot"/>
     <text x="40" y="24.5" fill="#92929C" font-size="10" letter-spacing="1.8" class="mono">ACTIVITY PULSE  ·  21D CADENCE</text>
 
-    <rect x="682.5" y="10.5" width="173.5" height="21" rx="10.5" fill="#141418" stroke="#2E2E38"/>
-    <text x="769.2" y="24" text-anchor="middle" fill="#92929C" font-size="9" letter-spacing="0.9" class="mono">STANDBY · AWAITING SYNC</text>
+    <rect x="724.0" y="10.5" width="132.0" height="21" rx="10.5" fill="#141418" stroke="#2E2E38"/>
+    <text x="790.0" y="24" text-anchor="middle" fill="#92929C" font-size="9" letter-spacing="0.9" class="mono">6 EVENTS · LIVE</text>
 
     <line x1="24" y1="40" x2="856" y2="40" stroke="#22222A" stroke-width="0.8"/>
 
@@ -53,20 +53,20 @@
     <line x1="24" y1="87" x2="540" y2="87" stroke="#18181E" stroke-width="0.7" stroke-dasharray="2 4"/>
     <line x1="24" y1="118" x2="540" y2="118" stroke="#22222A" stroke-width="0.8"/>
 
-    <g><rect x="20.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="45.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="71.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="97.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="123.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="149.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="174.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="200.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="226.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="252.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="278.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="303.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="329.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="355.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="381.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="407.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="432.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="458.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="484.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="510.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="536.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/></g>
-    <path d="M 24.0 118.0 L 49.8 118.0 L 75.6 118.0 L 101.4 118.0 L 127.2 118.0 L 153.0 118.0 L 178.8 118.0 L 204.6 118.0 L 230.4 118.0 L 256.2 118.0 L 282.0 118.0 L 307.8 118.0 L 333.6 118.0 L 359.4 118.0 L 385.2 118.0 L 411.0 118.0 L 436.8 118.0 L 462.6 118.0 L 488.4 118.0 L 514.2 118.0 L 540.0 118.0" stroke="#FAFAFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-    <circle cx="540.0" cy="118.0" r="4.5" stroke="#FAFAFA" stroke-width="1" fill="none" class="beacon-ring"/>
-    <circle cx="540.0" cy="118.0" r="2.6" fill="#FAFAFA" class="pulse-dot"/>
+    <g><rect x="20.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="45.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="71.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="97.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="123.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="149.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="174.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="200.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="226.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="252.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="278.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="303.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="329.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="355.4" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="381.2" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="407.0" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="432.8" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="458.6" y="116.0" width="8" height="2.0" rx="2" fill="#525263" opacity="0.42"/><rect x="484.4" y="103.5" width="8" height="14.5" rx="2" fill="#525263" opacity="0.55"/><rect x="510.2" y="60.0" width="8" height="58.0" rx="2" fill="#FAFAFA" opacity="0.85"/><rect x="536.0" y="103.5" width="8" height="14.5" rx="2" fill="#525263" opacity="0.55"/></g>
+    <path d="M 24.0 118.0 L 49.8 118.0 L 75.6 118.0 L 101.4 118.0 L 127.2 118.0 L 153.0 118.0 L 178.8 118.0 L 204.6 118.0 L 230.4 118.0 L 256.2 118.0 L 282.0 118.0 L 307.8 118.0 L 333.6 118.0 L 359.4 118.0 L 385.2 118.0 L 411.0 118.0 L 436.8 118.0 L 462.6 118.0 L 488.4 103.5 L 514.2 60.0 L 540.0 103.5" stroke="#FAFAFA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="540.0" cy="103.5" r="4.5" stroke="#FAFAFA" stroke-width="1" fill="none" class="beacon-ring"/>
+    <circle cx="540.0" cy="103.5" r="2.6" fill="#FAFAFA" class="pulse-dot"/>
 
     <text x="24" y="135" fill="#92929C" font-size="8.5" letter-spacing="0.8" class="mono">-20D</text>
     <text x="282" y="135" text-anchor="middle" fill="#92929C" font-size="8.5" letter-spacing="0.8" class="mono">-10D</text>
-    <text x="540" y="135" text-anchor="end" fill="#92929C" font-size="8.5" letter-spacing="0.8" class="mono">RUN TELEMETRY.YML</text>
+    <text x="540" y="135" text-anchor="end" fill="#92929C" font-size="8.5" letter-spacing="0.8" class="mono">TODAY</text>
 
     <!-- Vertical Divider -->
     <line x1="564" y1="50" x2="564" y2="138" stroke="#22222A" stroke-width="0.8"/>
 
     <!-- Right Panel: Language Mix -->
     <text x="586" y="57" fill="#92929C" font-size="9" letter-spacing="1.5" class="mono">LANGUAGE MIX</text>
-    <g><text x="721" y="98" text-anchor="middle" fill="#92929C" font-size="9.5" letter-spacing="0.8" class="mono">STANDBY · NO LANGUAGE DATA</text></g>
+    <g><text x="586" y="75" fill="#C4C4CC" font-size="9.5" class="mono">Python</text><rect x="692" y="68" width="118" height="5" rx="2.5" fill="#1C1C22"/><rect x="692" y="68" width="95.9" height="5" rx="2.5" fill="#FAFAFA"/><text x="856" y="75" text-anchor="end" fill="#92929C" font-size="9" class="mono">81%</text><text x="586" y="93" fill="#C4C4CC" font-size="9.5" class="mono">HTML</text><rect x="692" y="86" width="118" height="5" rx="2.5" fill="#1C1C22"/><rect x="692" y="86" width="22.1" height="5" rx="2.5" fill="#B4B4BE"/><text x="856" y="93" text-anchor="end" fill="#92929C" font-size="9" class="mono">19%</text></g>
   </g>
 </svg>
