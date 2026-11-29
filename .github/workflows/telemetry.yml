@@ -97,7 +97,7 @@ jobs:
 
       - name: Upload observability JSON summary artifact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: telemetry-observability-summary
           path: ${{ runner.temp }}/telemetry-summary.json
