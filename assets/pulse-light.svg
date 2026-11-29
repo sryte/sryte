@@ -67,6 +67,6 @@
 
     <!-- Right Panel: Language Mix -->
     <text x="586" y="57" fill="#595962" font-size="9" letter-spacing="1.5" class="mono">LANGUAGE MIX</text>
-    <g><text x="586" y="75" fill="#3F3F46" font-size="9.5" class="mono">Python</text><rect x="692" y="68" width="118" height="5" rx="2.5" fill="#E4E4E9"/><rect x="692" y="68" width="95.9" height="5" rx="2.5" fill="#09090B"/><text x="856" y="75" text-anchor="end" fill="#595962" font-size="9" class="mono">81%</text><text x="586" y="93" fill="#3F3F46" font-size="9.5" class="mono">HTML</text><rect x="692" y="86" width="118" height="5" rx="2.5" fill="#E4E4E9"/><rect x="692" y="86" width="22.1" height="5" rx="2.5" fill="#3F3F46"/><text x="856" y="93" text-anchor="end" fill="#595962" font-size="9" class="mono">19%</text></g>
+    <g><text x="586" y="75" fill="#3F3F46" font-size="9.5" class="mono">Python</text><rect x="692" y="68" width="118" height="5" rx="2.5" fill="#E4E4E9"/><rect x="692" y="68" width="109.0" height="5" rx="2.5" fill="#09090B"/><text x="856" y="75" text-anchor="end" fill="#595962" font-size="9" class="mono">92%</text><text x="586" y="93" fill="#3F3F46" font-size="9.5" class="mono">HTML</text><rect x="692" y="86" width="118" height="5" rx="2.5" fill="#E4E4E9"/><rect x="692" y="86" width="9.0" height="5" rx="2.5" fill="#3F3F46"/><text x="856" y="93" text-anchor="end" fill="#595962" font-size="9" class="mono">8%</text></g>
   </g>
 </svg>
