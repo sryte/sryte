@@ -1,0 +1,20 @@
+<svg width="880" height="16" viewBox="0 0 880 16" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="photon-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#18181B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .photon { animation: glide 6s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      @keyframes glide {
+        0% { transform: translateX(-180px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(900px); opacity: 0; }
+      }
+    </style>
+  </defs>
+  <line x1="0" y1="8" x2="880" y2="8" stroke="#E4E4E7" stroke-width="0.9"/>
+  <rect x="0" y="7.2" width="160" height="1.6" fill="url(#photon-light)" class="photon"/>
+</svg>

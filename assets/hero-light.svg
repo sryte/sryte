@@ -1,0 +1,147 @@
+<svg width="880" height="270" viewBox="0 0 880 270" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sryte">
+  <defs>
+    <!-- Architectural hairline grid -->
+    <pattern id="grid-light" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#EFEFF2" stroke-width="0.8"/>
+    </pattern>
+
+    <!-- Soft ambient monochrome spotlight -->
+    <radialGradient id="spot-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#09090B" stop-opacity="0.05"/>
+      <stop offset="60%" stop-color="#09090B" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Metallic specular sheen across wordmark -->
+    <linearGradient id="sheen-light" x1="-60%" y1="0%" x2="160%" y2="0%">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="42%" stop-color="#09090B"/>
+      <stop offset="50%" stop-color="#52525B"/>
+      <stop offset="58%" stop-color="#09090B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+      <animate attributeName="x1" values="-120%;120%" dur="6.5s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;240%" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Top edge Linear-style specular beam -->
+    <linearGradient id="edgeBeam-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#18181B" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#18181B" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Kinetic orbital curve gradient -->
+    <linearGradient id="orbitGrad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18181B" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#71717A" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#18181B" stop-opacity="0.5"/>
+    </linearGradient>
+
+    <clipPath id="heroClip-light">
+      <rect x="1" y="1" width="878" height="268" rx="18"/>
+    </clipPath>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      .beam-top { animation: slideBeam 7s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .beam-bot { animation: slideBeamRev 9s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .spot-drift { animation: drift 12s ease-in-out infinite; }
+      .orbit-a { animation: spinA 26s linear infinite; transform-origin: 690px 135px; }
+      .orbit-b { animation: spinB 19s linear infinite; transform-origin: 690px 135px; }
+      .orbit-c { animation: spinA 34s linear infinite; transform-origin: 690px 135px; }
+      .trace-1 { stroke-dasharray: 56 320; animation: traceFlow 5.5s linear infinite; }
+      .trace-2 { stroke-dasharray: 42 290; animation: traceFlowRev 7s linear infinite; }
+      .breathe { animation: breathe 4s ease-in-out infinite; }
+      @keyframes slideBeam {
+        0% { transform: translateX(-260px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(920px); opacity: 0; }
+      }
+      @keyframes slideBeamRev {
+        0% { transform: translateX(920px); opacity: 0; }
+        15% { opacity: 0.7; }
+        85% { opacity: 0.7; }
+        100% { transform: translateX(-260px); opacity: 0; }
+      }
+      @keyframes drift {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(45px, -18px); }
+      }
+      @keyframes spinA {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      @keyframes spinB {
+        from { transform: rotate(360deg); }
+        to { transform: rotate(0deg); }
+      }
+      @keyframes traceFlow {
+        from { stroke-dashoffset: 376; }
+        to { stroke-dashoffset: 0; }
+      }
+      @keyframes traceFlowRev {
+        from { stroke-dashoffset: 0; }
+        to { stroke-dashoffset: 332; }
+      }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.35; }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="0.5" y="0.5" width="879" height="269" rx="18" fill="#FFFFFF" stroke="#E4E4E7"/>
+
+  <g clip-path="url(#heroClip-light)">
+    <!-- Subtle architectural grid -->
+    <rect x="0" y="0" width="880" height="270" fill="url(#grid-light)" opacity="0.7"/>
+
+    <!-- Soft drifting monochrome spotlight -->
+    <ellipse cx="260" cy="115" rx="340" ry="180" fill="url(#spot-light)" class="spot-drift"/>
+    <ellipse cx="690" cy="135" rx="220" ry="160" fill="url(#spot-light)"/>
+
+    <!-- Top & bottom razor-thin specular edge glints -->
+    <rect x="0" y="0.5" width="220" height="1.5" fill="url(#edgeBeam-light)" class="beam-top"/>
+    <rect x="0" y="268" width="180" height="1.2" fill="url(#edgeBeam-light)" class="beam-bot"/>
+
+    <!-- Right-side Kinetic Architectural Sculpture (pure monochrome luxury) -->
+    <g opacity="0.95">
+      <!-- Outer static reference ring -->
+      <circle cx="690" cy="135" r="88" stroke="#E4E4E7" stroke-width="0.9"/>
+      <!-- Tilted orbital ellipses -->
+      <g class="orbit-a">
+        <ellipse cx="690" cy="135" rx="92" ry="38" transform="rotate(-24 690 135)" stroke="url(#orbitGrad-light)" stroke-width="1"/>
+        <ellipse cx="690" cy="135" rx="92" ry="38" transform="rotate(-24 690 135)" stroke="#18181B" stroke-width="1.4" stroke-linecap="round" class="trace-1"/>
+      </g>
+      <g class="orbit-b">
+        <ellipse cx="690" cy="135" rx="76" ry="30" transform="rotate(36 690 135)" stroke="url(#orbitGrad-light)" stroke-width="0.95"/>
+        <ellipse cx="690" cy="135" rx="76" ry="30" transform="rotate(36 690 135)" stroke="#18181B" stroke-width="1.3" stroke-linecap="round" class="trace-2"/>
+      </g>
+      <g class="orbit-c">
+        <circle cx="690" cy="135" r="52" stroke="#A1A1AA" stroke-width="0.8" stroke-dasharray="2 7"/>
+      </g>
+      <!-- Precision center focal point -->
+      <circle cx="690" cy="135" r="18" fill="#FAFAFA" stroke="#A1A1AA" stroke-width="0.9"/>
+      <circle cx="690" cy="135" r="3" fill="#09090B" class="breathe"/>
+    </g>
+
+    <!-- Left-side Editorial Typography -->
+    <g transform="translate(52, 0)">
+      <!-- Quiet top kicker -->
+      <circle cx="4" cy="60" r="2.5" fill="#09090B" class="breathe"/>
+      <text x="16" y="64" fill="#71717A" font-size="11" letter-spacing="2.4" class="mono">SRYTE</text>
+
+      <!-- Large specular-sheen wordmark -->
+      <text x="-2" y="144" fill="url(#sheen-light)" font-size="74" font-weight="600" letter-spacing="-3.2" class="sans">sryte</text>
+
+      <!-- Minimalist one-liner -->
+      <text x="2" y="182" fill="#52525B" font-size="15.5" font-weight="400" letter-spacing="-0.1" class="sans">software, systems &amp; hardware.</text>
+
+      <!-- Quiet bottom colophon inside hero -->
+      <text x="2" y="226" fill="#A1A1AA" font-size="11" letter-spacing="1.2" class="mono">kochi, in  ·  flutter · python · c++ · esp32</text>
+    </g>
+  </g>
+</svg>
