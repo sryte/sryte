@@ -1,0 +1,30 @@
+<svg width="840" height="118" viewBox="0 0 840 118" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="sryte tech stack matrix">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', 'DejaVu Sans', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="117" rx="12" fill="#FFFFFF" stroke="#D0D7DE"/>
+  
+  
+  <circle cx="18" cy="31" r="2.5" fill="#059669"/>
+  <text x="28" y="34.5" fill="#64748B" font-size="9.5" letter-spacing="1.1" class="mono">01 // APPS &amp; WEB</text>
+  <text x="18" y="63" fill="#0F172A" font-size="13.5" font-weight="600" class="sans">Flutter · Dart</text>
+  <text x="18" y="84" fill="#475569" font-size="10.2" class="mono">JS · HTML5 Canvas · WebGL</text>
+  <line x1="210" y1="22" x2="210" y2="96" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="228" cy="31" r="2.5" fill="#059669"/>
+  <text x="238" y="34.5" fill="#64748B" font-size="9.5" letter-spacing="1.1" class="mono">02 // SYSTEMS &amp; CV</text>
+  <text x="228" y="63" fill="#0F172A" font-size="13.5" font-weight="600" class="sans">Python · C / C++</text>
+  <text x="228" y="84" fill="#475569" font-size="10.2" class="mono">OpenCV · MediaPipe · Nuitka</text>
+  <line x1="420" y1="22" x2="420" y2="96" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="438" cy="31" r="2.5" fill="#059669"/>
+  <text x="448" y="34.5" fill="#64748B" font-size="9.5" letter-spacing="1.1" class="mono">03 // DATA &amp; LOCAL</text>
+  <text x="438" y="63" fill="#0F172A" font-size="13.5" font-weight="600" class="sans">Supabase · Postgres</text>
+  <text x="438" y="84" fill="#475569" font-size="10.2" class="mono">Hive · Isar · Offline-First</text>
+  <line x1="630" y1="22" x2="630" y2="96" stroke="#E5E7EB" stroke-width="1"/>
+  <circle cx="648" cy="31" r="2.5" fill="#059669"/>
+  <text x="658" y="34.5" fill="#64748B" font-size="9.5" letter-spacing="1.1" class="mono">04 // HARDWARE</text>
+  <text x="648" y="63" fill="#0F172A" font-size="13.5" font-weight="600" class="sans">ESP32 · Arduino</text>
+  <text x="648" y="84" fill="#475569" font-size="10.2" class="mono">MicroPython · I2C/I2S · ToF</text>
+</svg>
