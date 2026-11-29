@@ -1,0 +1,36 @@
+name: Profile Quality Gate
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run profile audit unit and integration tests
+        run: python -m unittest discover -s tests -v
+
+      - name: Enforce strict profile quality, security, a11y, and contrast gate
+        run: python scripts/audit_profile.py --root . --strict --budget-bytes 16384

@@ -1,0 +1,14 @@
+<svg width="880" height="32" viewBox="0 0 880 32" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="01 // SELECTED WORK">
+  <title>01 // SELECTED WORK</title>
+  <desc>Section header for 01 // SELECTED WORK (MOBILE · DESKTOP · GRAPHICS).</desc>
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
+      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+    </style>
+  </defs>
+  <rect x="0" y="9" width="2.5" height="10" rx="1.25" fill="#FAFAFA"/>
+  <text x="12" y="18" fill="#C4C4CC" font-size="10.5" letter-spacing="1.8" class="mono">01 // SELECTED WORK</text>
+  <text x="880" y="18" text-anchor="end" fill="#92929C" font-size="9.5" letter-spacing="1.2" class="mono">MOBILE · DESKTOP · GRAPHICS</text>
+  <line x1="0" y1="29" x2="880" y2="29" stroke="#22222A" stroke-width="0.8"/>
+</svg>
