@@ -1,97 +1,71 @@
-<svg width="434" height="192" viewBox="0 0 434 192" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="padikkam — Free KEAM exam prep app">
-  <title>padikkam — Free KEAM exam prep app</title>
-  <desc>Project card for padikkam showing an animated OMR exam sheet syncing offline JSON banks into Isar.</desc>
+<svg width="430" height="164" viewBox="0 0 430 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="padikkam">
   <defs>
     <linearGradient id="glint-padikkam-dark" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#E4E4E7" stop-opacity="0"/>
       <stop offset="50%" stop-color="#E4E4E7" stop-opacity="0.75"/>
       <stop offset="100%" stop-color="#E4E4E7" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="bayDots-padikkam-dark" width="8" height="8" patternUnits="userSpaceOnUse">
-      <circle cx="4" cy="4" r="0.55" fill="#262630"/>
-    </pattern>
     <clipPath id="clip-padikkam-dark">
-      <rect x="1" y="1" width="432" height="190" rx="14"/>
+      <rect x="1" y="1" width="428" height="162" rx="14"/>
     </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Inter', 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Consolas, monospace; }
       .glint { animation: cardGlint 7.5s cubic-bezier(0.4, 0, 0.2, 1) 0s infinite; }
+      .float-y { animation: floatY 4.5s ease-in-out 0s infinite; }
       .pulse-soft { animation: pulseSoft 3.6s ease-in-out 0s infinite; }
-      .dash-flow { stroke-dasharray: 16 40; animation: dashMove 3.8s linear infinite; }
+      .dash-flow { stroke-dasharray: 18 46; animation: dashMove 4.5s linear infinite; }
       @keyframes cardGlint {
         0% { transform: translateX(-160px); opacity: 0; }
-        20%, 80% { opacity: 0.9; }
-        100% { transform: translateX(464px); opacity: 0; }
+        20% { opacity: 0.9; }
+        80% { opacity: 0.9; }
+        100% { transform: translateX(460px); opacity: 0; }
+      }
+      @keyframes floatY {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-2.5px); }
       }
       @keyframes pulseSoft {
-        0%, 100% { opacity: 0.95; }
-        50% { opacity: 0.35; }
+        0%, 100% { opacity: 0.9; }
+        50% { opacity: 0.3; }
       }
       @keyframes dashMove {
-        from { stroke-dashoffset: 56; }
+        from { stroke-dashoffset: 64; }
         to { stroke-dashoffset: 0; }
       }
-      
-              .omr-1 { animation: omrPulse 3.6s ease-in-out 0s infinite; }
-              .omr-2 { animation: omrPulse 3.6s ease-in-out 1.2s infinite; }
-              .omr-3 { animation: omrPulse 3.6s ease-in-out 2.4s infinite; }
-              .pkt-slide { animation: pktSlide 2.6s ease-in-out infinite; }
-              @keyframes omrPulse { 0%, 100% { opacity: 0.28; } 35%, 55% { opacity: 1; } }
-              @keyframes pktSlide { 0%, 100% { transform: translateX(-14px); opacity: 0.25; } 50% { transform: translateX(14px); opacity: 1; } }
-      @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="433" height="191" rx="14" fill="#0D0D10" stroke="#22222A"/>
+  <rect x="0.5" y="0.5" width="429" height="163" rx="14" fill="#0D0D10" stroke="#222228"/>
 
   <g clip-path="url(#clip-padikkam-dark)">
+    <!-- Subtle top-edge specular glint -->
     <rect x="0" y="0.5" width="140" height="1.2" fill="url(#glint-padikkam-dark)" class="glint"/>
 
-    <g transform="translate(22, 20)">
-      <rect x="0" y="0" width="28" height="28" rx="7" fill="#111116" stroke="#363644" stroke-width="0.9"/>
+    <!-- Minimalist micro-icon top-left -->
+    <g transform="translate(24, 22)">
       
-              <rect x="7" y="8" width="14" height="2.2" rx="1.1" fill="#FAFAFA" class="pulse-soft"/>
-              <rect x="7" y="13" width="10" height="2.2" rx="1.1" fill="#525263"/>
-              <rect x="7" y="18" width="12" height="2.2" rx="1.1" fill="#525263"/>
+          <rect x="0" y="0" width="28" height="28" rx="7" fill="#121216" stroke="#3F3F46" stroke-width="0.9"/>
+          <rect x="7" y="8" width="14" height="2.2" rx="1.1" fill="#FAFAFA" class="pulse-soft"/>
+          <rect x="7" y="13" width="10" height="2.2" rx="1.1" fill="#52525B"/>
+          <rect x="7" y="18" width="12" height="2.2" rx="1.1" fill="#52525B"/>
     </g>
 
-    <rect x="318.0" y="22.5" width="94.0" height="21" rx="10.5" fill="#141418" stroke="#22222A"/>
-    <text x="365.0" y="36" text-anchor="middle" fill="#92929C" font-size="9" letter-spacing="0.9" class="mono">OPEN SOURCE</text>
+    <!-- Optional subtle right pill -->
+    
+  <rect x="317.6" y="22" width="90.4" height="21" rx="10.5" fill="#141418" stroke="#27272A"/>
+  <text x="362.8" y="35.5" text-anchor="middle" fill="#71717A" font-size="9" letter-spacing="0.9" class="mono">OPEN SOURCE</text>
 
-    <text x="60" y="39" fill="#FAFAFA" font-size="16.5" font-weight="600" letter-spacing="-0.3" class="sans">padikkam</text>
+    <!-- Title -->
+    <text x="64" y="38" fill="#FAFAFA" font-size="16" font-weight="600" letter-spacing="-0.3" class="sans">padikkam</text>
 
-    <text x="22" y="76" fill="#C4C4CC" font-size="12.2" class="sans">Free KEAM exam prep app</text>
-    <text x="22" y="95" fill="#C4C4CC" font-size="12.2" class="sans">storing offline PYQs for</text>
-    <text x="22" y="114" fill="#C4C4CC" font-size="12.2" class="sans">students without coaching.</text>
+    <!-- Description (2 clean lines max) -->
+    <text x="24" y="76" fill="#A1A1AA" font-size="12.5" class="sans">Free, open-source KEAM exam prep app built</text>
+    <text x="24" y="95" fill="#A1A1AA" font-size="12.5" class="sans">for students without coaching access.</text>
 
-    <g transform="translate(268, 58)">
-      <rect x="0" y="0" width="144" height="84" rx="9" fill="#111116" stroke="#22222A" stroke-width="0.85"/>
-      <rect x="0" y="0" width="144" height="84" rx="9" fill="url(#bayDots-padikkam-dark)" opacity="0.55"/>
-      <circle cx="10" cy="11" r="1.8" fill="#FAFAFA" class="pulse-soft"/>
-      <text x="16" y="13.5" fill="#92929C" font-size="7.5" letter-spacing="0.8" class="mono">ISAR // OFFLINE</text>
-      <line x1="8" y1="20" x2="136" y2="20" stroke="#22222A" stroke-width="0.7"/>
-      
-              <rect x="10" y="26" width="38" height="48" rx="4" fill="#0D0D10" stroke="#363644" stroke-width="0.9"/>
-              <circle cx="17" cy="36" r="2.2" fill="#FAFAFA" class="omr-1"/>
-              <rect x="23" y="34.8" width="18" height="2.4" rx="1.2" fill="#525263"/>
-              <circle cx="17" cy="46" r="2.2" fill="#FAFAFA" class="omr-2"/>
-              <rect x="23" y="44.8" width="14" height="2.4" rx="1.2" fill="#525263"/>
-              <circle cx="17" cy="56" r="2.2" fill="#FAFAFA" class="omr-3"/>
-              <rect x="23" y="54.8" width="16" height="2.4" rx="1.2" fill="#525263"/>
-              <rect x="14" y="65" width="30" height="2.5" rx="1.2" fill="#363644"/>
-              <rect x="14" y="65" width="22" height="2.5" rx="1.2" fill="#FAFAFA" class="pulse-soft"/>
-              <path d="M 50 50 H 86" stroke="#363644" stroke-width="0.9"/>
-              <path d="M 50 50 H 86" stroke="#FAFAFA" stroke-width="1.4" stroke-linecap="round" class="dash-flow"/>
-              <circle cx="68" cy="50" r="2" fill="#FAFAFA" class="pkt-slide"/>
-              <rect x="88" y="29" width="44" height="42" rx="5" fill="#0D0D10" stroke="#363644" stroke-width="0.9"/>
-              <ellipse cx="110" cy="39" rx="11" ry="3.5" fill="#111116" stroke="#FAFAFA" stroke-width="0.9"/>
-              <path d="M 99 39 V 50 C 99 52 121 52 121 50 V 39" stroke="#363644" stroke-width="0.9" fill="none"/>
-              <text x="110" y="64.5" text-anchor="middle" fill="#92929C" font-size="8" letter-spacing="0.4" class="mono">{JSON}</text>
-    </g>
-
-    <line x1="22" y1="156" x2="412" y2="156" stroke="#22222A" stroke-width="0.8"/>
-    <text x="22" y="177" fill="#92929C" font-size="10.5" letter-spacing="0.6" class="mono">FLUTTER · ISAR · JSON</text>
-    <text x="412" y="177" text-anchor="end" fill="#92929C" font-size="11" class="mono">↗</text>
+    <!-- Bottom divider & stack metadata -->
+    <line x1="24" y1="120" x2="406" y2="120" stroke="#222228" stroke-width="0.8"/>
+    <text x="24" y="142" fill="#71717A" font-size="10.5" letter-spacing="0.6" class="mono">FLUTTER · ISAR · JSON</text>
+    <text x="406" y="142" text-anchor="end" fill="#52525B" font-size="11" class="mono">↗</text>
   </g>
 </svg>
